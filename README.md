@@ -51,7 +51,7 @@ The goal of this project is to turn raw sales data into useful business insights
 
 ## 🔗 Connect with Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/JiSwadhin
+- 💼 LinkedIn: https://www.linkedin.com/in/ji-swadhin-12a02738b/
 
 
 ⭐ Thank you for visiting this project. Feedback and suggestions are always welcome!
